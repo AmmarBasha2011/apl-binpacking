@@ -1,0 +1,20 @@
+{
+  "name": "binpacking",
+  "package": "binpacking",
+  "version": "1.0.0",
+  "title": "مكتبة binpacking — مكتبة binpacking للغة APL للغة APL",
+  "description": "مكتبة binpacking للغة APL. كلمات عربية للغة APL تلف حزمة binpacking.",
+  "entry": "binpacking_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "binpacking"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "binpacking"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-binpacking"
+}
